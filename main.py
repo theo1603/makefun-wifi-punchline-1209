@@ -24,6 +24,22 @@ Revision: keep the loop, cut the explanation, and give the router
 a job. Semicolons make it three quick beats — Mom deflects, Dad
 deflects back, and the hardware is promoted to family referee,
 which implies the loop never ends without spelling it out.
+
+Second pass, reading the final line cold: the weak spot is that a
+referee normally settles a dispute, while this router settles
+nothing — but that mismatch is the joke's engine, since every
+login attempt now appeals to a box that only ever sends you back
+to the other parent. I tested two tightenings against it.
+"...our router now referees the marriage" is shorter and sharper,
+yet it narrows a whole-household gag into a marital one and loses
+the kid-narrator's "our". "...the router is the family referee"
+drops "now", but "now" is what marks the promotion as a recent,
+absurd change of office, so cutting it flattens the third beat.
+The parallel "set ... set" also earns its repetition: identical
+verbs make the parents mirror images, which is exactly the loop.
+Verdict: keep the line word for word; at 109 characters it leaves
+headroom under the 140 limit, and every candidate cut removed a
+beat rather than dead weight.
 """
 
 import os
